@@ -1,7 +1,20 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/", "destination": "/unhooked", "permanent": false },
-    { "source": "/unhooked/unhooked.apk", "destination": "https://github.com/jamiewambura254/unhooked-download/releases/latest/download/unhooked.apk", "permanent": false }
+    {
+      "source": "/",
+      "destination": "/unhooked",
+      "permanent": false
+    },
+    {
+      "source": "/unhooked/unhooked.apk",
+      "destination": "https://github.com/jamiewambura254/unhooked-download/releases/latest/download/unhooked.apk",
+      "permanent": false
+    },
+    {
+      "source": "/unhooked/setup",
+      "destination": "https://unhooked-server.onrender.com/setup",
+      "permanent": false
+    }
   ]
 }
