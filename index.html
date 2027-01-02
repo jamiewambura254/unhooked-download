@@ -13,7 +13,9 @@
 <meta property="og:image" content="https://www.jacote.co.ke/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#090b0e">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/site.css">
@@ -26,7 +28,7 @@
 <header class="front"><div class="wrap">
   <div class="top">
     <a class="me" href="/"><img class="day" src="/assets/mark.svg" width="34" height="34" alt=""><img class="night" src="/assets/mark-light.svg" width="34" height="34" alt="">James Wambura</a>
-    <nav aria-label="Main"><a href="#work">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#work">Products</a><a href="#about">About</a><a class="wide-only" href="#services">Services</a><a class="wide-only" href="#contact">Contact</a></nav>
   </div>
   <div class="hero">
     <div>
@@ -39,8 +41,8 @@
 </div></header>
 
 <main>
-  <section class="page" id="work"><div class="wrap">
-    <h2>What we make</h2>
+  <section class="page tint" id="work"><div class="wrap">
+    <div class="title"><h2>What we make</h2><p class="lede">Four products you can order, try or follow today.</p></div>
     <div class="goods">
       <article class="good big coffee">
         <div>
@@ -81,32 +83,55 @@
     </div>
   </div></section>
 
-  <section class="page"><div class="wrap">
-    <h2>More from Jacote Group</h2>
-    <ul class="ledger">
-      <li><h3>Wambura Business Hub</h3><p>Online ordering for a family shop in Gatanga, Murang’a: groceries, gas and services, for delivery or pickup.</p><p class="go"><a href="https://wambura.shop">wambura.shop</a></p></li>
-      <li><h3>Jacotello</h3><p>Ice cream, ice pops and sweets in Makwa. Order on your phone and pay with M-Pesa.</p><p class="go"><a href="https://jacotello.shop">jacotello.shop</a></p></li>
-      <li><h3>JacotePOS Matatu</h3><p>For SACCO drivers: the stage queue, parcels and a live map of working matatus.</p><p class="go">Not launched yet</p></li>
-      <li><h3>Kahawa House</h3><p>A sample café website with a menu, M-Pesa checkout and orders sent to WhatsApp.</p><p class="go">Demo</p></li>
-    </ul>
-  </div></section>
-
-  <section class="page" id="about"><div class="wrap about">
-    <h2>About us</h2>
-    <div>
-      <p class="say">Jacote Group is the home of the businesses I run and the software I build, from coffee and ice cream to shop tills and phone apps.</p>
-      <p class="lede">Running a business here shows you what’s missing: tools that take M-Pesa, work on an ordinary phone and keep going when the internet doesn’t. So we make them ourselves, and offer them to others.</p>
-      <dl class="card">
-        <div><dt>Founder</dt><dd>James Wambura</dd></div>
-        <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
-        <div><dt>We believe in</dt><dd>Cultivating Innovation, Empowering Growth</dd></div>
-      </dl>
+  <section class="page" id="more"><div class="wrap">
+    <div class="title"><h2>More from Jacote Group</h2><p class="lede">Shops that take orders online, and projects we’re still working on.</p></div>
+    <div class="row" id="businesses">
+      <h3>Businesses</h3>
+      <ul class="ledger">
+        <li><h4>Wambura Business Hub</h4><p>Online ordering for a family shop in Gatanga, Murang’a: groceries, gas and services, for delivery or pickup.</p><p class="go"><a href="https://wambura.shop">wambura.shop</a></p></li>
+        <li><h4>Jacotello</h4><p>Ice cream, ice pops and sweets in Makwa. Order on your phone and pay with M-Pesa.</p><p class="go"><a href="https://jacotello.shop">jacotello.shop</a></p></li>
+      </ul>
+    </div>
+    <div class="row" id="projects">
+      <h3>Projects</h3>
+      <ul class="ledger">
+        <li><h4>JacotePOS Matatu</h4><p>For SACCO drivers: the stage queue, parcels and a live map of working matatus.</p><p class="go">Not launched yet</p></li>
+        <li><h4>Kahawa House</h4><p>A sample café website with a menu, M-Pesa checkout and orders sent to WhatsApp.</p><p class="go">Demo</p></li>
+      </ul>
     </div>
   </div></section>
 
-  <section class="page"><div class="wrap build">
-    <h2>Need something built for your business?</h2>
-    <p class="lede">Tell me what you sell and what slows you down.</p>
+  <section class="page tint" id="about"><div class="wrap">
+    <div class="title"><h2>About us</h2><p class="lede">Who is behind Jacote Group, why it exists and what we know how to do.</p></div>
+    <div class="row" id="biography">
+      <h3>Biography</h3>
+      <div>
+        <p class="say">I’m James Wambura. Jacote Group is the home of the businesses I run and the software I build, from coffee and ice cream to shop tills and phone apps.</p>
+        <dl class="card">
+          <div><dt>Founder</dt><dd>James Wambura</dd></div>
+          <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
+          <div><dt>We believe in</dt><dd>Cultivating Innovation, Empowering Growth</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="row" id="background">
+      <h3>Background</h3>
+      <p class="say">Running a business here shows you what’s missing: tools that take <span class="one-line">M-Pesa</span>, work on an ordinary phone and keep going when the internet doesn’t. So we make them ourselves, and offer them to others.</p>
+    </div>
+    <div class="row" id="skills">
+      <h3>Skills and experience</h3>
+      <ul class="ledger pair">
+        <li><h4>Online shops and M-Pesa</h4><p>Copper Finch takes orders and M-Pesa payments on its own website.</p></li>
+        <li><h4>Tills that work offline</h4><p>JacotePOS sells, counts stock and shows profit, even when the internet goes.</p></li>
+        <li><h4>Android apps</h4><p>Unhooked blocks what you want to quit until the last day you chose.</p></li>
+        <li><h4>AI in two languages</h4><p>ThinkTime, now in testing, answers in English or Kiswahili.</p></li>
+        <li><h4>Running a business</h4><p>Coffee, ice cream, and a family shop selling groceries and gas.</p></li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="page build" id="services"><div class="wrap">
+    <div class="title"><h2>Need something built for your business?</h2><p class="lede">Tell me what you sell and what slows you down.</p></div>
     <ul>
       <li><h3>Online shops</h3><p>Orders and M-Pesa payments on your own website, like Copper Finch.</p></li>
       <li><h3>Tills and stock</h3><p>Sales, stock and profit for your shop, like JacotePOS.</p></li>
@@ -114,11 +139,9 @@
     </ul>
     <p class="acts"><a class="btn" href="https://wa.me/254799654411?text=Hi%20James%2C%20I%27d%20like%20something%20built%20for%20my%20business.">WhatsApp me about your idea</a></p>
   </div></section>
-</main>
 
-<footer class="contact" id="contact"><div class="wrap">
-  <div class="in">
-    <div><h2>Get in touch</h2><p class="lede">About an order, a product, or something you need built.</p></div>
+  <section class="page" id="contact"><div class="wrap">
+    <div class="title"><h2>Get in touch</h2><p class="lede">About an order, a product, or something you need built.</p></div>
     <ul class="ways">
       <li><a href="https://wa.me/254799654411"><span>WhatsApp</span><span>0799 654 411</span></a></li>
       <li><a href="tel:+254799654411"><span>Call</span><span>0799 654 411</span></a></li>
@@ -126,8 +149,36 @@
       <li><a href="https://github.com/jamiewambura254"><span>GitHub</span><span>jamiewambura254</span></a></li>
       <li class="at"><span>Location</span><span>Nairobi, Kenya</span></li>
     </ul>
+  </div></section>
+</main>
+
+<footer class="bottom"><div class="wrap">
+  <div class="map">
+    <p class="foot"><img src="/assets/mark-light.svg" width="44" height="44" alt=""><span><strong>Jacote Group</strong><br>Cultivating Innovation, Empowering Growth</span></p>
+    <nav aria-labelledby="f-about"><h2 id="f-about">About</h2><ul>
+      <li><a href="/#biography">Biography</a></li>
+      <li><a href="/#background">Background</a></li>
+      <li><a href="/#skills">Skills and experience</a></li>
+    </ul></nav>
+    <nav aria-labelledby="f-explore"><h2 id="f-explore">Explore</h2><ul>
+      <li><a href="/#work">Portfolio</a></li>
+      <li><a href="/#businesses">Businesses</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#services">Services</a></li>
+    </ul></nav>
+    <nav aria-labelledby="f-connect"><h2 id="f-connect">Connect</h2><ul>
+      <li><a href="/#contact">Contact</a></li>
+      <li><a href="https://wa.me/254799654411">WhatsApp</a></li>
+      <li><a href="mailto:jacotewambura@gmail.com">Email</a></li>
+      <li><a href="https://github.com/jamiewambura254">GitHub</a></li>
+    </ul></nav>
+    <nav aria-labelledby="f-info"><h2 id="f-info">Information</h2><ul>
+      <li><a href="/privacy">Privacy policy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/terms#copyright">Copyright</a></li>
+    </ul></nav>
   </div>
-  <div class="end"><p class="foot"><img class="day" src="/assets/mark.svg" width="44" height="44" alt=""><img class="night" src="/assets/mark-light.svg" width="44" height="44" alt=""><span><strong>Jacote Group</strong><br>Cultivating Innovation, Empowering Growth</span></p></div>
+  <div class="end"><p>© 2027 Jacote Group, Nairobi, Kenya</p></div>
 </div></footer>
 </body>
 </html>

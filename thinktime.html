@@ -13,7 +13,9 @@
 <meta property="og:image" content="https://www.jacote.co.ke/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#090b0e">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/site.css">
@@ -23,7 +25,7 @@
 <header class="front sub"><div class="wrap">
   <div class="top">
     <a class="me" href="/"><img class="day" src="/assets/mark.svg" width="34" height="34" alt=""><img class="night" src="/assets/mark-light.svg" width="34" height="34" alt="">James Wambura</a>
-    <nav aria-label="Main"><a href="/#work">Products</a><a href="/#about">About</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="/#work">Products</a><a href="/#about">About</a><a class="wide-only" href="/#services">Services</a><a class="wide-only" href="#contact">Contact</a></nav>
   </div>
   <h1>ThinkTime</h1>
   <p class="lede">Airtime for your brain. AI answers in daily, weekly and monthly bundles, paid with M-Pesa.</p>
@@ -31,7 +33,7 @@
 </div></header>
 
 <main id="main">
-  <section class="page"><div class="wrap two">
+  <section class="page tint"><div class="wrap two">
     <div>
       <h2>Why bundles</h2>
       <p>Many AI services want a card and a monthly subscription in dollars. ThinkTime works like airtime: buy a day, a week or a month when you need it, from your M-Pesa.</p>
@@ -48,7 +50,7 @@
   </div></section>
 
   <section class="page"><div class="wrap">
-    <h2>Planned prices</h2>
+    <div class="title"><h2>Planned prices</h2><p class="lede">One price for each bundle, paid with M-Pesa.</p></div>
     <table class="prices">
       <thead><tr><th scope="col">Bundle</th><th scope="col">Questions</th><th scope="col" class="per">Lasts</th><th scope="col">Price</th></tr></thead>
       <tbody>
@@ -61,21 +63,44 @@
     </table>
     <p class="note">Prices may change before launch. Built with Next.js, PostgreSQL, the Claude API and M-Pesa.</p>
   </div></section>
+
+  <section class="page tint" id="contact"><div class="wrap">
+    <div class="title"><h2>Want an early look?</h2><p class="lede">Send me a message and I’ll tell you when ThinkTime opens.</p></div>
+    <ul class="ways">
+      <li><a href="https://wa.me/254799654411?text=Hi%20James%2C%20I%27d%20like%20an%20early%20look%20at%20ThinkTime."><span>WhatsApp</span><span>0799 654 411</span></a></li>
+      <li><a href="mailto:jacotewambura@gmail.com?subject=ThinkTime"><span>Email</span><span>jacotewambura@gmail.com</span></a></li>
+    </ul>
+    <p class="acts"><a href="/#work">Back to all products</a></p>
+  </div></section>
 </main>
 
-<footer class="contact" id="contact"><div class="wrap">
-  <div class="in">
-  <div>
-  <h2>Want an early look?</h2>
-  <p class="lede">Send me a message and I’ll tell you when ThinkTime opens.</p>
-  <p class="acts"><a href="/">Back to all products</a></p>
+<footer class="bottom"><div class="wrap">
+  <div class="map">
+    <p class="foot"><img src="/assets/mark-light.svg" width="44" height="44" alt=""><span><strong>Jacote Group</strong><br>Cultivating Innovation, Empowering Growth</span></p>
+    <nav aria-labelledby="f-about"><h2 id="f-about">About</h2><ul>
+      <li><a href="/#biography">Biography</a></li>
+      <li><a href="/#background">Background</a></li>
+      <li><a href="/#skills">Skills and experience</a></li>
+    </ul></nav>
+    <nav aria-labelledby="f-explore"><h2 id="f-explore">Explore</h2><ul>
+      <li><a href="/#work">Portfolio</a></li>
+      <li><a href="/#businesses">Businesses</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#services">Services</a></li>
+    </ul></nav>
+    <nav aria-labelledby="f-connect"><h2 id="f-connect">Connect</h2><ul>
+      <li><a href="/#contact">Contact</a></li>
+      <li><a href="https://wa.me/254799654411">WhatsApp</a></li>
+      <li><a href="mailto:jacotewambura@gmail.com">Email</a></li>
+      <li><a href="https://github.com/jamiewambura254">GitHub</a></li>
+    </ul></nav>
+    <nav aria-labelledby="f-info"><h2 id="f-info">Information</h2><ul>
+      <li><a href="/privacy">Privacy policy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/terms#copyright">Copyright</a></li>
+    </ul></nav>
   </div>
-  <ul class="ways">
-    <li><a href="https://wa.me/254799654411?text=Hi%20James%2C%20I%27d%20like%20an%20early%20look%20at%20ThinkTime."><span>WhatsApp</span><span>0799 654 411</span></a></li>
-    <li><a href="mailto:jacotewambura@gmail.com?subject=ThinkTime"><span>Email</span><span>jacotewambura@gmail.com</span></a></li>
-  </ul>
-  </div>
-  <div class="end"><p class="foot"><img class="day" src="/assets/mark.svg" width="44" height="44" alt=""><img class="night" src="/assets/mark-light.svg" width="44" height="44" alt=""><span><strong>Jacote Group</strong><br>Cultivating Innovation, Empowering Growth</span></p></div>
+  <div class="end"><p>© 2027 Jacote Group, Nairobi, Kenya</p></div>
 </div></footer>
 </body>
 </html>
